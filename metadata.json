@@ -1,0 +1,6 @@
+{
+  "name": "Pro IPTV Hub",
+  "description": "صندوق أدوات IPTV احترافي متكامل لفحص وتحويل وإدارة قوائم M3U وسيرفرات MAC و Xtream و CCcam",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

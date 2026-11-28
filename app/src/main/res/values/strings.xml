@@ -1,0 +1,27 @@
+<resources>
+    <string name="app_name">Pro IPTV Hub</string>
+    <string name="brand_header">PRO IPTV HUB</string>
+    <string name="hero_brand_name">Index IPTV</string>
+    <string name="hero_subtitle">صندوق أدوات IPTV الاحترافي المتكامل</string>
+    <string name="btn_youtube">يوتيوب</string>
+    <string name="btn_telegram">تيليجرام</string>
+    <string name="search_tools_hint">ابحث في الـ 16 أداة…</string>
+    <string name="history_title">سجل العمليات</string>
+    <string name="back_label">رجوع</string>
+    <string name="run_check">بدء الفحص</string>
+    <string name="run_execute">تنفيذ العملية</string>
+    <string name="load_sample">نموذج تجريبي</string>
+    <string name="pick_file">اختيار ملف</string>
+    <string name="copy_output">نسخ النتيجة</string>
+    <string name="share_output">مشاركة</string>
+    <string name="clear_history">مسح السجل</string>
+    <string name="simulation_mode_label">وضع المحاكاة الذكية</string>
+    <string name="live_mode_label">فحص شبكة فعلي</string>
+    <string name="menu_open">فتح القائمة</string>
+    <string name="logo_description">شعار Index IPTV</string>
+    <string name="telegram_channel_name">تطبيقاتي | Apk Plus</string>
+    <string name="telegram_channel_url">https://t.me/qweqwe2019bot2bot</string>
+    <string name="developer_url">https://t.me/Hamodi9005</string>
+    <string name="developer_label">حساب المطور (@Hamodi9005)</string>
+    <string name="copyright_channel">جميع الحقوق محفوظة لقناة تطبيقاتي | Apk Plus</string>
+</resources>
